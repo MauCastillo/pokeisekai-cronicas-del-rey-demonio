@@ -52,3 +52,11 @@ Tools/DataPipeline/node_modules/
 Tools/DataPipeline/.cache/
 *.keystore
 *.jks
+
+# Unity Android CMake/Ninja temp & recovery snapshots
+.utmp/
+Assets/_Recovery
+Assets/_Recovery.meta
+
+# GitHub workflow kept locally / versioned under ci/workflows/ until OAuth token has `workflow` scope
+.github/workflows/

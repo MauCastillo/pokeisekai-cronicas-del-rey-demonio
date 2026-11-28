@@ -1,0 +1,16 @@
+{
+  "name": "PokeIsekai.Data",
+  "rootNamespace": "PokeIsekai.Data",
+  "references": [
+    "PokeIsekai.Domain"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

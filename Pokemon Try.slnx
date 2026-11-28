@@ -1,4 +1,9 @@
 ﻿<Solution>
-  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="PokeIsekai.Presentation.csproj" />
   <Project Path="Assembly-CSharp-Editor.csproj" />
+  <Project Path="PokeIsekai.Domain.csproj" />
+  <Project Path="PokeIsekai.Tests.EditMode.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="PokeIsekai.Data.csproj" />
+  <Project Path="PokeIsekai.Tests.PlayMode.csproj" />
 </Solution>

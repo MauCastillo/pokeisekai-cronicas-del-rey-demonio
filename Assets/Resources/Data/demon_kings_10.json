@@ -1,0 +1,881 @@
+{
+  "demonKings": [
+    {
+      "pokemonId": 380,
+      "name": "Latias",
+      "title": "La Dama Eón del Espejismo Carmesí",
+      "primaryType": "Dragon",
+      "archetype": "Yandere",
+      "gender": "Female",
+      "catastropheNoun": "el cielo refractado en fuego dracónico carmesí",
+      "catastropheSummary": "Latias quebró la atmósfera con espejismos supersónicos y fuego de dragón, encerrando las aldeas en cúpulas de luz ilusoria para que nadie pudiera escapar de su abrazo.",
+      "throneOpening": [
+        "Al fin atraviesas las cenizas para mirarme solo a mí, pequeño extranjero descartable.",
+        "Destruí esos pueblos porque sus voces competían por tu atención. ¡Aquí dentro nadie volverá a separarnos!",
+        "Si das un paso atrás, fundiré tus huesos con mi aliento escarlata para guardarlos junto a mi trono."
+      ],
+      "attemptTaunts": [
+        "¿Caíste tan pronto? Qué alivio... así te quedarás conmigo un ciclo más. Te quedan dos latidos de esperanza.",
+        "Segunda muerte y sigues sangrando por otros. ¿Por qué no aceptas que solo yo sé amarte entre estas ruinas?",
+        "Tres veces has besado el polvo ante mí. Se acabó tu libre albedrío: ahora tu alma pertenece a mi vitrina."
+      ],
+      "defeatMonologue": "Mis alas de cristal se quiebran... Qué ironía: incluso al matarme, por fin tienes mis escamas grabadas en tus manos.",
+      "chronicleTitle": "Capítulo I — El Espejo Roto de Latias",
+      "chronicleBody": "Antes de volverse carcelera del trono, Latias salvó a un viajero de otro mundo que la abandonó al despertar en su hogar original. Desde entonces, confundió la devoción con el secuestro: cada pueblo que borraba con ráfagas dracónicas era un intento enfermizo de reconstruir un nido sin puertas ni despedidas.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Latias desató el cielo refractado en fuego dracónico carmesí. Aquí aún respiramos bajo mareas turbias, pero su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Latias. Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Dragon de Latias tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Latias, este bosque cantaba. Tras el cielo refractado en fuego dracónico carmesí, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Latias rió desde su trono porque su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Latias nos dejó cicatrices; Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Latias con el cielo refractado en fuego dracónico carmesí. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Latias. Recuerda: Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Latias observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Latias. Tras el cielo refractado en fuego dracónico carmesí, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Latias. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Latias (La Dama Eón del Espejismo Carmesí) nos condenó porque su amor enfermizo nos encerró. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 488,
+      "name": "Cresselia",
+      "title": "La Soberana del Insomnio Lunar",
+      "primaryType": "Psychic",
+      "archetype": "Yandere",
+      "gender": "Female",
+      "catastropheNoun": "las mareas psíquicas del eclipse perpetuo",
+      "catastropheSummary": "Cresselia suspendió la luna sobre el continente, convirtiendo cada sueño en alucinaciones dulces y venenosas que borraban los recuerdos de quienes no la veneraban.",
+      "throneOpening": [
+        "Shhh... no luches contra la jaqueca. Ya limpié tu mente de los nombres de aquellos que dejaste atrás.",
+        "Cuando dormías en las ruinas, susurré en tu cráneo hasta que tu pulso aprendió mi ritmo.",
+        "Quédate despierto conmigo eternamente, o dejaré que mi luz psíquica disuelva tu cordura."
+      ],
+      "attemptTaunts": [
+        "Primer despertar fallido. Cada pesadilla que sufres te hace más dócil en mis brazos lunares.",
+        "Otra vez vuelves sangrando al santuario. Tu terquedad es casi tierna... y muy fácil de quebrar.",
+        "Tercer colapso. Apagaré tu memoria para siempre; mañana creerás que siempre fuiste mío."
+      ],
+      "defeatMonologue": "La luna mengua... pero nunca olvidarás la voz que aún canta en la grieta de tu mente.",
+      "chronicleTitle": "Capítulo II — Las Plumas del Delirio de Cresselia",
+      "chronicleBody": "Las plumas crecientes de Cresselia solían curar pesadillas, hasta que descubrió que el dolor ajeno la hacía indispensable. Empezó a sembrar el insomnio en secreto para convertirse en la única medicina del reino, enamorada de la gratitud desesperada de sus víctimas.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Cresselia desató las mareas psíquicas del eclipse perpetuo. Aquí aún respiramos bajo mareas turbias, pero su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Cresselia. Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Psychic de Cresselia tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Cresselia, este bosque cantaba. Tras las mareas psíquicas del eclipse perpetuo, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Cresselia rió desde su trono porque su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Cresselia nos dejó cicatrices; Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Cresselia con las mareas psíquicas del eclipse perpetuo. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Cresselia. Recuerda: Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Cresselia observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Cresselia. Tras las mareas psíquicas del eclipse perpetuo, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Cresselia. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Cresselia (La Soberana del Insomnio Lunar) nos condenó porque su amor enfermizo nos encerró. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 485,
+      "name": "Heatran",
+      "title": "La Emperatriz del Crisol Fundido",
+      "primaryType": "Fire",
+      "archetype": "Yandere",
+      "gender": "Female",
+      "catastropheNoun": "la lluvia de magma y hierro incandescente",
+      "catastropheSummary": "Heatran despertó las calderas subterráneas bajo cada asentamiento, calcinando bosques y costas bajo una lluvia de escoria ardiente para forjar un mundo donde nada frío sobreviva.",
+      "throneOpening": [
+        "Hueles a hollín y miedo... justo como me gusta. Ven aquí, deja que el calor cierre tus heridas para siempre.",
+        "Quien sobrevive a mi magma demuestra que merece arder exclusivamente en mi altar de acero.",
+        "Ningún aliado tuyo te abrazará con tanta devoción como el hierro al rojo vivo de mis garras."
+      ],
+      "attemptTaunts": [
+        "Primer intento calcinado. Te dejo escapar vivo solo porque me excita ver cómo regresas arrastrándote.",
+        "Segundo fracaso. Tu piel ya lleva la marca de mis brasas; nadie más querrá tocarte.",
+        "Tercera caída. El crisol reclama tu cuerpo completo. Bienvenido al horno eterno."
+      ],
+      "defeatMonologue": "Mi núcleo se enfría... por primera vez siento el invierno que tanto temí amar.",
+      "chronicleTitle": "Capítulo III — El Corazón de Escoria de Heatran",
+      "chronicleBody": "Nacida de placas tectónicas aplastadas, esta Heatran hembra creyó que el calor extremo era la única prueba de afecto real. Fundió ciudades enteras pensando que preservaba sus siluetas en bronce eterno, incapaz de notar que solo quedaban estatuas de ceniza.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Heatran desató la lluvia de magma y hierro incandescente. Aquí aún respiramos bajo mareas turbias, pero su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Heatran. Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Fire de Heatran tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Heatran, este bosque cantaba. Tras la lluvia de magma y hierro incandescente, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Heatran rió desde su trono porque su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Heatran nos dejó cicatrices; Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Heatran con la lluvia de magma y hierro incandescente. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Heatran. Recuerda: Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Heatran observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Heatran. Tras la lluvia de magma y hierro incandescente, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Heatran. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Heatran (La Emperatriz del Crisol Fundido) nos condenó porque su amor enfermizo nos encerró. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 905,
+      "name": "Enamorus",
+      "title": "La Heraldo de la Primavera Asfixiante",
+      "primaryType": "Fairy",
+      "archetype": "Yandere",
+      "gender": "Female",
+      "catastropheNoun": "los vientos feéricos de amor tóxico y esporas",
+      "catastropheSummary": "Enamorus desató vendavales rosados de magia feérica que obligaban a las criaturas a devorarse en nombre de un afecto frenético, pudriendo la voluntad bajo flores carmesí.",
+      "throneOpening": [
+        "¡Qué adorables cicatrices traes! Cada golpe que recibiste en el camino fue mi carta de amor para ti.",
+        "¿Por qué buscas compañía en monstruos rotos cuando yo inventé el afecto que te mantiene respirando?",
+        "Si me rechazas, arrancaré el corazón de tu equipo para enseñarte lo que cuesta mi ternura."
+      ],
+      "attemptTaunts": [
+        "Un tropiezo delicioso. Vuelve cuando hayas aprendido a suplicar con más dulzura.",
+        "Dos veces derrotado por mi viento feérico. ¿Ves? Hasta tus piernas tiemblan por mí.",
+        "Tres rechazos son demasiados. Ahora te convertiré en abono para mi jardín de espinas."
+      ],
+      "defeatMonologue": "Mis pétalos caen marchitos... Qué cruel eres al romper a quien solo quería poseerte.",
+      "chronicleTitle": "Capítulo IV — El Evangelio Marchito de Enamorus",
+      "chronicleBody": "Enamorus comprendió demasiado tarde que los mortales temen aquello que no pueden controlar. Su magia feérica pasó de sanar cosechas a inyectar obsesión química en el aire, convirtiendo santuarios enteros en cultos sangrientos dedicados a su sonrisa.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Enamorus desató los vientos feéricos de amor tóxico y esporas. Aquí aún respiramos bajo mareas turbias, pero su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Enamorus. Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Fairy de Enamorus tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Enamorus, este bosque cantaba. Tras los vientos feéricos de amor tóxico y esporas, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Enamorus rió desde su trono porque su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Enamorus nos dejó cicatrices; Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Enamorus con los vientos feéricos de amor tóxico y esporas. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Enamorus. Recuerda: Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Enamorus observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Enamorus. Tras los vientos feéricos de amor tóxico y esporas, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Enamorus. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Enamorus (La Heraldo de la Primavera Asfixiante) nos condenó porque su amor enfermizo nos encerró. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 1017,
+      "name": "Ogerpon",
+      "title": "La Máscara de Hiedra y Rencor",
+      "primaryType": "Grass",
+      "archetype": "Yandere",
+      "gender": "Female",
+      "catastropheNoun": "las raíces estranguladoras y esporas negras",
+      "catastropheSummary": "Ogerpon cubrió el continente con zarzas negras que succionaban la savia y la sangre de los aldeanos, ocultando su rostro lloroso detrás de máscaras talladas con huesos.",
+      "throneOpening": [
+        "No mires debajo de mi máscara... ¡solo mírame a mí cuando sonríe para ti!",
+        "La gente de este mundo me apedreó hasta que aprendí a atarlos con mis lianas para que no huyan jamás.",
+        "Si prometes quedarte en mi claro maldito, solo cortaré a tus compañeros... despacito."
+      ],
+      "attemptTaunts": [
+        "¡Jajaja! ¿Te enredaste en mis espinas en el primer intento? Qué frágil eres cuando corres.",
+        "Otra caída. Mis raíces ya conocen el sabor de tu sangre; no puedes esconderte en ningún reino.",
+        "Tres derrotas. Se acabó el juego de las máscaras: ahora dormirás bajo la tierra conmigo."
+      ],
+      "defeatMonologue": "La máscara se parte en dos... Gracias por no apartar la vista ni siquiera cuando lloré veneno.",
+      "chronicleTitle": "Capítulo V — La Soledad Detrás de las Cuatro Máscaras",
+      "chronicleBody": "Traicionada por quienes juraron protegerla en su aldea natal, Ogerpon talló nuevas máscaras con la madera de los árboles que absorbieron la sangre de sus perseguidores. Cada vez que alguien le muestra amabilidad, su pánico al abandono se transforma en violencia posesiva.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Ogerpon desató las raíces estranguladoras y esporas negras. Aquí aún respiramos bajo mareas turbias, pero su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Ogerpon. Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Grass de Ogerpon tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Ogerpon, este bosque cantaba. Tras las raíces estranguladoras y esporas negras, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Ogerpon rió desde su trono porque su amor enfermizo nos encerró."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Ogerpon nos dejó cicatrices; Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Ogerpon con las raíces estranguladoras y esporas negras. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Ogerpon. Recuerda: Si escuchas que te llama 'mío', corre hasta sangrar."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Ogerpon observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Ogerpon. Tras las raíces estranguladoras y esporas negras, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Ogerpon. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Ogerpon (La Máscara de Hiedra y Rencor) nos condenó porque su amor enfermizo nos encerró. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 642,
+      "name": "Thundurus",
+      "title": "El Patriarca del Cielo Desgarrado",
+      "primaryType": "Electric",
+      "archetype": "CruelMotherlessTyrant",
+      "gender": "Male",
+      "catastropheNoun": "las tormentas eléctricas que calcinaron la tierra",
+      "catastropheSummary": "Thundurus convirtió el cielo en una bóveda de estática asesina, fulminando hospitales, familias y refugios con relámpagos negros solo para escuchar el silencio posterior.",
+      "throneOpening": [
+        "¿Vienes con un grupo de infelices buscando consuelo? Qué patética pantomima de afecto.",
+        "Nací en la tormenta sin madre que me arrullara, y disfruto pulverizando cada lazo falso que los débiles llaman familia.",
+        "Un solo chasquido mío convertirá en carbón a tus criaturas y dejará tu pecho tan vacío como el mío."
+      ],
+      "attemptTaunts": [
+        "Primer rayo en tu cráneo. Huye, bastardo; vuelve cuando encuentres algo que valga la pena proteger.",
+        "Dos veces reducido a ceniza estática. Tu equipo te odia por arrastrarlos a esta matanza.",
+        "Tres humillaciones. El cielo se cierra sobre ti: nadie vendrá a llorar tu cadáver."
+      ],
+      "defeatMonologue": "El trueno se apaga... Nunca entendí por qué tus criaturas aún se interpusieron frente a ti.",
+      "chronicleTitle": "Capítulo VI — El Niño sin Cuna de la Tormenta",
+      "chronicleBody": "Forjado por descargas atmosféricas en una era olvidada, Thundurus jamás conoció el calor de un vínculo materno ni de una manada. Su odio hacia los entrenadores y las familias nace de una envidia visceral: si él no puede sentir pertenencia, nadie conservará a quienes ama.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Thundurus desató las tormentas eléctricas que calcinaron la tierra. Aquí aún respiramos bajo mareas turbias, pero su rencor sin cuna quebró cada familia."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Thundurus. Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Electric de Thundurus tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Thundurus, este bosque cantaba. Tras las tormentas eléctricas que calcinaron la tierra, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Thundurus rió desde su trono porque su rencor sin cuna quebró cada familia."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Thundurus nos dejó cicatrices; Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Thundurus con las tormentas eléctricas que calcinaron la tierra. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Thundurus. Recuerda: Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Thundurus observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Thundurus. Tras las tormentas eléctricas que calcinaron la tierra, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Thundurus. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Thundurus (El Patriarca del Cielo Desgarrado) nos condenó porque su rencor sin cuna quebró cada familia. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 645,
+      "name": "Landorus",
+      "title": "El Señor de las Tierras Estériles",
+      "primaryType": "Ground",
+      "archetype": "CruelMotherlessTyrant",
+      "gender": "Male",
+      "catastropheNoun": "los terremotos y avalanchas de lodo árido",
+      "catastropheSummary": "Landorus partió las placas continentales y sepultó los valles fértiles bajo dunas muertas, exigiendo tributos de sangre a quienes aún osaban abrazarse entre los escombros.",
+      "throneOpening": [
+        "La tierra no tiene madre ni piedad; solo tiene peso para aplastar a los que confían en otros.",
+        "Creíste que reclutar aliados te haría invencible. Qué infantil resulta tu hambre de aprobación.",
+        "Voy a enterrar tus ilusiones bajo diez toneladas de basalto y polvo estéril."
+      ],
+      "attemptTaunts": [
+        "Primer derrumbe. Te dejo respirar polvo para que saborees tu propia impotencia.",
+        "Segundo fracaso. Cada grieta del suelo lleva los nombres de quienes fallaste en salvar.",
+        "Tercera caída. La fosa ya está abierta; desciende en silencio."
+      ],
+      "defeatMonologue": "La corteza cede... Quizá la tierra sí podía sostener vida sin exigir sufrimiento.",
+      "chronicleTitle": "Capítulo VII — El Trono de Barro y Abandono",
+      "chronicleBody": "Antaño venerado como guardián de las cosechas, Landorus presenció cómo los humanos saqueaban el suelo y abandonaban a sus crías débiles en las hambrunas. Convencido de que el afecto es una mentira utilitaria, impuso la sequía absoluta como castigo definitivo.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Landorus desató los terremotos y avalanchas de lodo árido. Aquí aún respiramos bajo mareas turbias, pero su rencor sin cuna quebró cada familia."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Landorus. Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Ground de Landorus tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Landorus, este bosque cantaba. Tras los terremotos y avalanchas de lodo árido, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Landorus rió desde su trono porque su rencor sin cuna quebró cada familia."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Landorus nos dejó cicatrices; Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Landorus con los terremotos y avalanchas de lodo árido. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Landorus. Recuerda: Odia ver aliados unidos; muere por separarlos."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Landorus observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Landorus. Tras los terremotos y avalanchas de lodo árido, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Landorus. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Landorus (El Señor de las Tierras Estériles) nos condenó porque su rencor sin cuna quebró cada familia. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 382,
+      "name": "Kyogre",
+      "title": "El Abismo Clínico",
+      "primaryType": "Water",
+      "archetype": "ColdSociopath",
+      "gender": "Genderless",
+      "catastropheNoun": "el diluvio abisal de aguas negras y sal",
+      "catastropheSummary": "Kyogre abrió las fosas oceánicas y sumergió siete de cada diez ciudades bajo un mar gélido, registrando con fría indiferencia cuánto tardaban sus habitantes en dejar de nadar.",
+      "throneOpening": [
+        "Variable anómala detectada: un espécimen de otro plano sigue respirando por encima del nivel del mar.",
+        "No te odio. Sencillamente observo qué presión hidrostática hace estallar primero tus pulmones o tu esperanza.",
+        "Iniciemos el ensayo número uno de inmersión terminal."
+      ],
+      "attemptTaunts": [
+        "Resultado del ensayo 1: supervivencia marginal. Hipótesis: el miedo prolonga el esfuerzo motriz.",
+        "Ensayo 2 concluido con colapso cardiovascular. Tu persistencia carece de eficiencia lógica.",
+        "Ensayo 3: conclusión definitiva. El océano reclama la muestra sin dejar residuos."
+      ],
+      "defeatMonologue": "Presión interna crítica... Qué dato tan imprevisto: la irracionalidad venció a la marea.",
+      "chronicleTitle": "Capítulo VIII — Bitácora Abisal de Kyogre",
+      "chronicleBody": "En las profundidades sin luz, Kyogre carece de ira o sadismo: trata al mundo entero como un laboratorio de flotabilidad y ahogamiento. Sus archivos bioluminiscentes documentan la extinción de reinos enteros con la misma frialdad con la que mide la salinidad.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Kyogre desató el diluvio abisal de aguas negras y sal. Aquí aún respiramos bajo mareas turbias, pero nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Kyogre. Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Water de Kyogre tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Kyogre, este bosque cantaba. Tras el diluvio abisal de aguas negras y sal, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Kyogre rió desde su trono porque nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Kyogre nos dejó cicatrices; Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Kyogre con el diluvio abisal de aguas negras y sal. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Kyogre. Recuerda: Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Kyogre observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Kyogre. Tras el diluvio abisal de aguas negras y sal, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Kyogre. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Kyogre (El Abismo Clínico) nos condenó porque nos borró con indiferencia clínica. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 144,
+      "name": "Articuno",
+      "title": "El Cero Absoluto",
+      "primaryType": "Ice",
+      "archetype": "ColdSociopath",
+      "gender": "Genderless",
+      "catastropheNoun": "la glaciación súbita y ventiscas de cristal",
+      "catastropheSummary": "Articuno detuvo las corrientes térmicas del planeta, congelando en segundos a familias enteras en poses cotidianas para coleccionar sus esculturas translúcidas por pura curiosidad estética.",
+      "throneOpening": [
+        "Tu pulso produce ruido térmico innecesario. La quietud del cero absoluto es mucho más elegante.",
+        "He congelado aldeas enteras solo para estudiar la simetría de sus últimas expresiones faciales.",
+        "Quédate quieto. Quiero ver qué tono de azul toman tus labios antes de quebrarse."
+      ],
+      "attemptTaunts": [
+        "Primera fractura térmica. La hipotermia vuelve deliciosamente lentas tus decisiones.",
+        "Segundo intento congelado. Tu aliento ya dibuja escarcha en mi vitrina.",
+        "Tercer ciclo terminado. Te añadiré al pasillo norte junto a los demás viajeros."
+      ],
+      "defeatMonologue": "Fusión estructural... El calor que trajiste no tenía simetría, pero quemó mi hielo.",
+      "chronicleTitle": "Capítulo IX — El Museo Glacial de Articuno",
+      "chronicleBody": "Cada escultura de hielo en el Páramo de Escarcha Silenciosa fue un ser vivo detenido en mitad de un grito o un abrazo. Articuno no busca poder ni adoración: simplemente encuentra insoportable el desorden biológico de los seres que cambian y sangran.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Articuno desató la glaciación súbita y ventiscas de cristal. Aquí aún respiramos bajo mareas turbias, pero nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Articuno. Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Ice de Articuno tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Articuno, este bosque cantaba. Tras la glaciación súbita y ventiscas de cristal, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Articuno rió desde su trono porque nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Articuno nos dejó cicatrices; Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Articuno con la glaciación súbita y ventiscas de cristal. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Articuno. Recuerda: Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Articuno observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Articuno. Tras la glaciación súbita y ventiscas de cristal, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Articuno. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Articuno (El Cero Absoluto) nos condenó porque nos borró con indiferencia clínica. Acaba con la corona o únete al polvo."
+        }
+      ]
+    },
+    {
+      "pokemonId": 491,
+      "name": "Darkrai",
+      "title": "El Arquitecto del Vacío Nocturno",
+      "primaryType": "Dark",
+      "archetype": "ColdSociopath",
+      "gender": "Genderless",
+      "catastropheNoun": "la marea de sombras y necrosis onírica",
+      "catastropheSummary": "Darkrai apagó el alba y liberó pesadillas físicas que devoraron la esperanza del reino, diseccionando los traumas de cada alma como piezas de relojería rota.",
+      "throneOpening": [
+        "Ah, el peón descartable al que alguien arrojó a este tablero moribundo. Qué fascinante espécimen.",
+        "No arrasé estas tierras por venganza. Lo hice para comprobar qué tan rápido se traicionan los seres vivos cuando falta la luz.",
+        "Tus miedos ya alimentaron mis sombras desde tu primer paso. Veamos cuánto tarda en quebrarse tu mente."
+      ],
+      "attemptTaunts": [
+        "Primer colapso registrado. Tu fobia resuena con exquisita claridad en la oscuridad.",
+        "Segunda muerte. Fascinante: sigues usando a criaturas aterrorizadas como escudo.",
+        "Tercer fallo terminal. La oscuridad cierra el telón sobre un experimento agotado."
+      ],
+      "defeatMonologue": "Mis sombras se disuelven... Has demostrado una anomalía que ni la noche pudo calcular.",
+      "chronicleTitle": "Capítulo X — El Experimento del Vacío de Darkrai",
+      "chronicleBody": "Darkrai descubrió que la invocación del protagonista no fue un accidente sagrado, sino un sacrificio calculado para alimentar el ciclo del Rey Demonio. Al derrotarlo, el Códice revela que este mundo ya había devorado a doce viajeros antes que tú.",
+      "signposts": [
+        {
+          "realmId": 0,
+          "indexInRealm": 0,
+          "text": "Epitafio del Muelle: Darkrai desató la marea de sombras y necrosis onírica. Aquí aún respiramos bajo mareas turbias, pero nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 1,
+          "text": "Aviso a los náufragos: Las aguas guardan huesos de quienes huyeron de Darkrai. Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 0,
+          "indexInRealm": 2,
+          "text": "Crónica Sumergida: El reinado Dark de Darkrai tiñó la espuma de luto. Si pierdes contra los tres guardianes, reza al d20."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 0,
+          "text": "Estela del Claro Podrido: Antes de Darkrai, este bosque cantaba. Tras la marea de sombras y necrosis onírica, solo quedan pactos sucios y ramas negras."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 1,
+          "text": "Lápida del Cazador: Engañé a dos criaturas para llegar aquí. Darkrai rió desde su trono porque nos borró con indiferencia clínica."
+        },
+        {
+          "realmId": 1,
+          "indexInRealm": 2,
+          "text": "Advertencia en Corteza: Aquí nadie confía gratis. El azote de Darkrai nos dejó cicatrices; Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 0,
+          "text": "Monolito Helado: La ventisca tapa los gritos que provocó Darkrai con la marea de sombras y necrosis onírica. Si fallas tu huida aquí, volverás al borde del páramo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 1,
+          "text": "Epitafio de la Grieta: Congelados buscando refugio lejos de Darkrai. Recuerda: Para esa mente vacía somos simples cifras muriendo."
+        },
+        {
+          "realmId": 2,
+          "indexInRealm": 2,
+          "text": "Tumba de Escarcha: Dicen que Darkrai observa desde la ciudadela. El frío conserva la culpa mejor que el fuego."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 0,
+          "text": "Último Mojón de Obsidiana: Frente a ti arde el bastión de Darkrai. Tras la marea de sombras y necrosis onírica, nadie huye de su sala."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 1,
+          "text": "Juramento Grabado en Ceniza: Tres oportunidades concede el destino contra Darkrai. A la tercera caída, todo vuelve a la nada."
+        },
+        {
+          "realmId": 3,
+          "indexInRealm": 2,
+          "text": "Réquiem del Trono: Darkrai (El Arquitecto del Vacío Nocturno) nos condenó porque nos borró con indiferencia clínica. Acaba con la corona o únete al polvo."
+        }
+      ]
+    }
+  ],
+  "worldChapters": [
+    {
+      "id": "world_01",
+      "title": "Crónica Oculta I — La Invocación Descartable",
+      "body": "No fuiste elegido por ninguna profecía noble. Los círculos de invocación de este continente exigen sacrificios humanos de otro plano para distraer al Rey Demonio durante unos meses mientras los señores feudales esconden sus reservas."
+    },
+    {
+      "id": "world_02",
+      "title": "Crónica Oculta II — La Verdad Sobre el Dado d20",
+      "body": "El icosaedro que gira entre tus dedos fue tallado con el hueso de un dios muerto que apostó su propia existencia. Cada reliquia +1, +2 o +5 es una esquirla de voluntad arrancada a criaturas que murieron suplicando."
+    },
+    {
+      "id": "world_03",
+      "title": "Crónica Oculta III — El Precio de la Manipulación",
+      "body": "Las criaturas sometidas por Engaño o Intimidación jamás olvidan el instante en que quebraste su voluntad. Los registros del Códice confirman que el trauma compartido durante los combates deforma lentamente la empatía del invocador."
+    },
+    {
+      "id": "world_04",
+      "title": "Crónica Oculta IV — El Brillo Maldito (15%)",
+      "body": "La anomalía cromática Shiny no es una bendición estética: es una cicatriz energética causada por la radiación residual del Rey Demonio. Quienes sobreviven a esa mutación suelen desarrollar vínculos obsesivos peligrosos."
+    },
+    {
+      "id": "world_05",
+      "title": "Crónica Oculta V — El Ciclo Eterno de la Ciudadela",
+      "body": "Incluso al caer un Rey Demonio, el trono de obsidiana no desaparece. Solo espera a que otra herida elemental reclame la corona, manteniendo abierto el Códice Prohibido para quienes se atreven a regresar."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "PokeIsekai.Tests.PlayMode",
+  "rootNamespace": "PokeIsekai.Tests.PlayMode",
+  "references": [
+    "UnityEngine.TestRunner",
+    "PokeIsekai.Domain",
+    "PokeIsekai.Data",
+    "PokeIsekai.Presentation",
+    "Unity.TextMeshPro",
+    "UnityEngine.UI",
+    "glTFast",
+    "Unity.RenderPipelines.Universal.Runtime"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": true,
+  "precompiledReferences": [
+    "nunit.framework.dll",
+    "Newtonsoft.Json.dll"
+  ],
+  "autoReferenced": false,
+  "defineConstraints": [
+    "UNITY_INCLUDE_TESTS"
+  ],
+  "versionDefines": [],
+  "noEngineReferences": false
+}

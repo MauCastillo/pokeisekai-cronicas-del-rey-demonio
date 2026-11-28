@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PokeIsekai: Crónicas del Rey Demonio — Dark Isekai RPG Roguelite 3D</title>
+  <meta name="description" content="RPG Narrativo Dark Isekai Roguelite 3D Mobile-First (Unity 6 URP). 4 Reinos, 280 Pokémon 3D, 10 Reyes Demonio Legendarios, Novela Visual Cómic y Dado d20." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Cinzel:wght@600;800&family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="halftone-bg" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#inicio">
+        <span class="brand-badge">d20</span>
+        <span class="brand-title">POKEISEKAI</span>
+      </a>
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#galeria">Capturas 3D</a>
+        <a href="#sistemas">Sistemas</a>
+        <a href="#balance">Balance</a>
+        <a href="#instalacion">Android APK</a>
+        <a href="#prompt-spec">PROMPT.md</a>
+        <a href="#autor">Sobre Mí</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy comic-panel">
+          <div class="comic-tag">UNITY 6 URP · ANDROID LANDSCAPE · CLEAN ARCHITECTURE</div>
+          <h1 class="display-title">PokeIsekai:<br /><span>Crónicas del Rey Demonio</span></h1>
+          <p class="lead">
+            Arrojado como una pieza descartable a un mundo fracturado, deberás sobrevivir a
+            <strong>4 Reinos malditos</strong>, negociar mediante el <strong>Dado del Destino (d20)</strong>,
+            combatir con partículas elementales en 3D y enfrentar a <strong>1 de 10 Reyes Demonio Legendarios</strong>
+            capaces de reescribir la historia completa de la partida.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="https://github.com/MauCastillo/pokeisekai-cronicas-del-rey-demonio/releases/download/v1.0.0/PokeIsekai-Release.apk">
+              Descargar Android APK (v1.0.0)
+            </a>
+            <a class="btn btn-gold" href="https://github.com/MauCastillo/pokeisekai-cronicas-del-rey-demonio/releases">
+              Ver Releases
+            </a>
+            <a class="btn btn-outline" href="https://github.com/MauCastillo/pokeisekai-cronicas-del-rey-demonio" target="_blank" rel="noopener noreferrer">
+              Código en GitHub
+            </a>
+          </div>
+          <div class="hero-pills">
+            <span>280 Pokémon 3D + Shiny 15%</span>
+            <span>840+ Viñetas Cómic</span>
+            <span>10 Reyes Demonio</span>
+            <span>Dado d20 + Reliquias</span>
+          </div>
+        </div>
+
+        <div class="hero-visual comic-panel">
+          <figure class="shot-card hero-shot" data-caption="Overworld 3D estilo diorama con 4 Reinos, banderas elementales y carteles-epitafio dinámicos">
+            <img src="./assets/screenshots/01_overworld_3d.png" alt="Overworld 3D de PokeIsekai con diorama de bioma" loading="eager" />
+            <figcaption>Overworld Diorama 3D — PlayMode Unity 6 URP</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="comic-caption">EVIDENCIA EN PLAYMODE (1280×720)</span>
+          <h2>Galería Visual del Juego Real</h2>
+          <p>Capturas directas del editor y escena principal <code>PokeIsekaiMain.unity</code> con modelos glTF 2.0 convertidos a URP Lit, viñetas cómic, dado icosaedro 3D y combate con partículas.</p>
+        </div>
+        <div class="gallery-grid">
+          <figure class="comic-panel shot-card" data-caption="Mapa Overworld 3D estilo Super Mario World oscuro con carteles-epitafio reescritos por el Rey Demonio activo.">
+            <img src="./assets/screenshots/01_overworld_3d.png" alt="Mapa Overworld 3D de los 4 Reinos" loading="lazy" />
+            <figcaption><strong>01 · Mapa Overworld 3D</strong> — Biomas, nodos elementales y epitafios dinámicos.</figcaption>
+          </figure>
+          <figure class="comic-panel shot-card" data-caption="Novela Visual oscura estilo cómic con retratos 2D HD, bocadillos tintados y acciones sociales d20.">
+            <img src="./assets/screenshots/02_visual_novel_comic.png" alt="Novela Visual oscura estilo cómic antes del combate" loading="lazy" />
+            <figcaption><strong>02 · Novela Visual Cómic</strong> — Diálogos psicológicos, fobias y elecciones sociales.</figcaption>
+          </figure>
+          <figure class="comic-panel shot-card" data-caption="Dado icosaedro d20 en 3D con resolución animada y aplicación de reliquias (+1, +2, +5).">
+            <img src="./assets/screenshots/03_dice_3d_d20.png" alt="Dado d20 en 3D estilo Baldur's Gate" loading="lazy" />
+            <figcaption><strong>03 · Dado del Destino d20</strong> — Persuasión, Engaño, Intimidación y Huida.</figcaption>
+          </figure>
+          <figure class="comic-panel shot-card" data-caption="Combate 3D por turnos: Charmander vs Latias Shiny (Reina Demonio) con texturas URP Lit, bruma y partículas elementales.">
+            <img src="./assets/screenshots/04_combat_3d_battle.png" alt="Combate 3D por turnos con Charmander y Latias Shiny" loading="lazy" />
+            <figcaption><strong>04 · Combate 3D URP Lit</strong> — Escala normalizada, niebla y partículas elementales.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="sistemas" class="section alt-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="comic-caption">DISEÑO &amp; ARQUITECTURA CLEAN</span>
+          <h2>Pilares de Jugabilidad y Código</h2>
+        </div>
+
+        <div class="cards-grid">
+          <article class="comic-panel feature-card">
+            <h3>4 Reinos Nombrados &amp; Rey Demonio Dinámico</h3>
+            <p>Progresión por <strong>Reino Escondido en las Profundidades</strong>, <strong>Bosque de los Susurros Marchitos</strong>, <strong>Páramo de Escarcha Silenciosa</strong> y <strong>Ciudadela de Ceniza y Obsidiana</strong>. Al inicio se sortea 1 de 10 Reyes Demonio (5+ Hembra <em>Yandere</em>, 2 Macho tiranos sin afecto materno, 3 Sin Género sociópatas) que reescribe los 120 carteles y capítulos del juego.</p>
+          </article>
+
+          <article class="comic-panel feature-card">
+            <h3>Catálogo Offline Curado de 280 Pokémon</h3>
+            <p>560 modelos 3D (<code>Pokemon-3D-api</code> regular + shiny) transcodificados sin conexión a glTF 2.0 puro con texturas 256×256 PNG para URP Lit y 560 retratos 2D HD para tarjetas estilo <em>Pokédex Grid</em>. Probabilidad Shiny del 15%, género 50/50 y 8% / 33% (Shiny+Hembra) de rasgo de seducción oscura.</p>
+          </article>
+
+          <article class="comic-panel feature-card">
+            <h3>Dado d20, Fobias &amp; Combate Baldur's Gate</h3>
+            <p>El jugador elige una Fobia inicial (<strong>Oscuridad</strong>, <strong>Insectos</strong> o <strong>Muerte</strong>) que añade <strong>+10%</strong> de daño recibido por tipos afines. Recluta mediante Persuasión, Engaño o Intimidación o combate por turnos con varianza <strong>10% Fallo / 20% Roce 0.45× / 60% Impacto / 10% Crítico 1.45×</strong>, XP +35/+15 y evolución al llegar a 100 XP.</p>
+          </article>
+
+          <article class="comic-panel feature-card">
+            <h3>Clean Architecture en Unity 6</h3>
+            <ul>
+              <li><code>PokeIsekai.Domain</code>: C# puro con <code>noEngineReferences: true</code> (tabla de tipos, d20, Monte Carlo, checkpoints).</li>
+              <li><code>PokeIsekai.Data</code>: Catálogo embebido, caché <code>StreamingAssets</code> (Desktop/Android/WebGL) y persistencia JSON.</li>
+              <li><code>PokeIsekai.Presentation</code>: 1 <code>MonoBehaviour</code> por archivo, <code>Screen.safeArea</code>, Landscape bloqueado y URP VFX.</li>
+              <li><code>Tests/EditMode &amp; PlayMode</code>: 14 pruebas unitarias/simulación + 3 pruebas funcionales visuales.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="balance" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="comic-caption">SIMULACIÓN MONTE CARLO VERIFICADA</span>
+          <h2>Curva de Desgaste y Pruebas Automatizadas</h2>
+          <p>Validación matemática sobre 2,000 combates simulados por reino con equipo de 3 Pokémon y verificación en Unity Test Framework.</p>
+        </div>
+
+        <div class="two-col">
+          <div class="comic-panel table-panel">
+            <h3>Resultados Monte Carlo (2,000 iteraciones/reino)</h3>
+            <table>
+              <thead>
+                <tr>
+                  <th>Reino</th>
+                  <th>Objetivo Desgaste</th>
+                  <th>Resultado Medido</th>
+                  <th>Tasa Victoria</th>
+                  <th>Al Perder Huida</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Reino Escondido en las Profundidades</td>
+                  <td>Inicial (10% Evo)</td>
+                  <td><strong>0.576</strong> vidas</td>
+                  <td>99.8%</td>
+                  <td>Reinicio Total (CD 5)</td>
+                </tr>
+                <tr>
+                  <td>Bosque de los Susurros Marchitos</td>
+                  <td>&ge; 1.50 vidas</td>
+                  <td><strong>1.610</strong> vidas</td>
+                  <td>68.9%</td>
+                  <td>Reinicio Total</td>
+                </tr>
+                <tr>
+                  <td>Páramo de Escarcha Silenciosa</td>
+                  <td>~ 2.00 vidas</td>
+                  <td><strong>2.038</strong> vidas</td>
+                  <td>60.6%</td>
+                  <td>Checkpoint Reino</td>
+                </tr>
+                <tr>
+                  <td>Ciudadela de Ceniza y Obsidiana</td>
+                  <td>~ 2.33 vidas</td>
+                  <td><strong>2.337</strong> vidas</td>
+                  <td>43.4%</td>
+                  <td>Checkpoint Reino</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="comic-panel stats-panel">
+            <h3>Batería de Pruebas &amp; Craft Game Floors</h3>
+            <ul class="check-list">
+              <li><strong>EditMode Tests:</strong> <code>14 / 14</code> pasados (0 fallos, 0 omitidos).</li>
+              <li><strong>PlayMode Tests:</strong> <code>3 / 3</code> pasados (Landscape, SafeArea, glTF URP Lit, Overworld, d20 3D y Crónicas).</li>
+              <li><strong>Errores de Consola en Ejecución:</strong> <code>0</code>.</li>
+              <li><strong>Rey Demonio Final:</strong> Sin huida, máximo 3 intentos con sello de calavera persistente y desbloqueo de <em>Crónicas Prohibidas</em>.</li>
+              <li><strong>Reliquias d20 Excluyentes:</strong> <code>+1</code> (15%), <code>+2</code> (5%), <code>+5</code> (1%) — drop total 21% con valor esperado 0.30.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="instalacion" class="section alt-band">
+      <div class="container">
+        <div class="section-header">
+          <span class="comic-caption">DESCARGA Y DESPLIEGUE MÓVIL</span>
+          <h2>Instalación en Android (.apk) &amp; Releases</h2>
+        </div>
+
+        <div class="two-col">
+          <div class="comic-panel install-panel">
+            <h3>Guía Rápida de Instalación en Android</h3>
+            <ol>
+              <li>Descarga <code>PokeIsekai-Release.apk</code> desde el botón principal o la sección de Releases.</li>
+              <li>En tu teléfono Android (<strong>Android 8.0 / API 26+ · ARM64</strong>), abre el archivo descargado y autoriza <em>"Instalar aplicaciones desconocidas"</em> para tu navegador o gestor de archivos.</li>
+              <li>Abre <strong>PokeIsekai: Crónicas del Rey Demonio</strong>. La aplicación bloquea automáticamente la orientación en <strong>Horizontal (LandscapeLeft / LandscapeRight)</strong> y se adapta a pantallas <code>16:9</code>, <code>19.5:9</code> y <code>20:9</code> con <code>Screen.safeArea</code>.</li>
+              <li>Todos los modelos 3D, retratos 2D, diálogos y audio están embebidos offline dentro del APK.</li>
+            </ol>
+          </div>
+
+          <div class="comic-panel release-panel">
+            <h3>Historial de Releases &amp; CI/CD</h3>
+            <div class="release-item">
+              <span class="release-badge">v1.0.0 · RELEASE ACTUAL</span>
+              <h4>Android Release APK (IL2CPP ARM64)</h4>
+              <p>Build completo con los 4 Reinos en 3D, catálogo offline de 280 Pokémon (560 GLBs + 560 PNGs), 10 Reyes Demonio, Dado d20 3D y Libro de Crónicas Prohibidas.</p>
+              <a class="btn btn-primary btn-sm" href="https://github.com/MauCastillo/pokeisekai-cronicas-del-rey-demonio/releases/download/v1.0.0/PokeIsekai-Release.apk">
+                Descargar PokeIsekai-Release.apk
+              </a>
+            </div>
+            <p class="ci-note">
+              El repositorio incluye el template de workflow <a href="https://github.com/MauCastillo/pokeisekai-cronicas-del-rey-demonio/blob/main/ci/workflows/unity-ci-cd.yml" target="_blank" rel="noopener noreferrer"><code>ci/workflows/unity-ci-cd.yml</code></a> (copia lista para activar en <code>.github/workflows/unity-ci-cd.yml</code> con el permiso <code>workflow</code> y secreto <code>UNITY_LICENSE</code>). Este portal se despliega desde <code>main/docs</code> en GitHub Pages.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="prompt-spec" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="comic-caption">ESPECIFICACIÓN DEL PROYECTO</span>
+          <h2>Documento <code>PROMPT.md</code></h2>
+          <p>Especificación íntegra usada para diseñar, construir, balancear y desplegar el videojuego de forma autónoma.</p>
+        </div>
+
+        <div class="comic-panel prompt-box">
+          <div class="prompt-toolbar">
+            <span>Archivo fuente: <a href="./PROMPT.md" target="_blank" rel="noopener noreferrer">docs/PROMPT.md</a></span>
+            <button id="toggle-prompt-btn" class="btn btn-outline btn-sm" type="button" aria-expanded="false">
+              Expandir texto completo
+            </button>
+          </div>
+          <pre id="prompt-content" class="prompt-pre collapsed">Cargando PROMPT.md...</pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="autor" class="section alt-band">
+      <div class="container">
+        <div class="comic-panel author-card">
+          <div class="author-badge">SOBRE MÍ / AUTOR</div>
+          <h2>Mao Castillo</h2>
+          <p class="author-role">Creador de contenido sobre desarrollo de software e inteligencia artificial</p>
+          <p class="author-bio">
+            Construyo sistemas reales de software, videojuegos e inteligencia artificial aplicados a producción, mostrando de forma abierta la arquitectura, el balance matemático y el flujo de automatización de principio a fin.
+          </p>
+          <div class="social-links">
+            <a class="btn btn-primary" href="https://www.youtube.com/@MaoCastilloIA" target="_blank" rel="noopener noreferrer">
+              YouTube · @MaoCastilloIA
+            </a>
+            <a class="btn btn-gold" href="https://www.tiktok.com/@mabrydev" target="_blank" rel="noopener noreferrer">
+              TikTok · @mabrydev
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>PokeIsekai: Crónicas del Rey Demonio · Unity 6 URP · Hecho por Mao Castillo</span>
+      <a href="#inicio">Volver arriba ↑</a>
+    </div>
+  </footer>
+
+  <div id="lightbox" class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada de captura">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Cerrar imagen">&times;</button>
+    <img id="lightbox-img" src="" alt="" />
+    <p id="lightbox-caption"></p>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

@@ -104,6 +104,32 @@ namespace PokeIsekai.Editor.ProjectBootstrap
             litMat.SetColor("_EmissionColor", new Color(0.24f, 0.24f, 0.24f, 1f));
             EditorUtility.SetDirty(litMat);
 
+            string particleTexPath = "Assets/Resources/Materials/ParticleSoftCircle.png";
+            if (!File.Exists(particleTexPath))
+            {
+                const int sz = 64;
+                var circleTex = new Texture2D(sz, sz, TextureFormat.RGBA32, false);
+                var cPixels = new Color[sz * sz];
+                float half = (sz - 1) * 0.5f;
+                for (int y = 0; y < sz; y++)
+                {
+                    for (int x = 0; x < sz; x++)
+                    {
+                        float dx = (x - half) / half;
+                        float dy = (y - half) / half;
+                        float d = Mathf.Clamp01(1f - Mathf.Sqrt(dx * dx + dy * dy));
+                        float alpha = d * d;
+                        cPixels[y * sz + x] = new Color(1f, 1f, 1f, alpha);
+                    }
+                }
+                circleTex.SetPixels(cPixels);
+                circleTex.Apply();
+                File.WriteAllBytes(particleTexPath, circleTex.EncodeToPNG());
+                Object.DestroyImmediate(circleTex);
+                AssetDatabase.ImportAsset(particleTexPath, ImportAssetOptions.ForceUpdate);
+            }
+            var savedCircleTex = AssetDatabase.LoadAssetAtPath<Texture2D>(particleTexPath);
+
             string particleMatPath = "Assets/Resources/Materials/ParticleTranslucentTemplate.mat";
             var particleShader = Shader.Find("Universal Render Pipeline/Particles/Unlit") ?? Shader.Find("Sprites/Default");
             var particleMat = AssetDatabase.LoadAssetAtPath<Material>(particleMatPath);
@@ -122,6 +148,7 @@ namespace PokeIsekai.Editor.ProjectBootstrap
                 particleMat.renderQueue = (int)RenderQueue.Transparent;
                 particleMat.EnableKeyword("_SURFACE_TYPE_TRANSPARENT");
             }
+            particleMat.SetTexture("_BaseMap", savedCircleTex);
             particleMat.SetColor("_BaseColor", Color.white);
             EditorUtility.SetDirty(particleMat);
 
